@@ -1,0 +1,5 @@
+- id: directory-picker
+  disabled: true
+- insert:
+    - id: multi-workspace-picker
+      name: '@dsh-local/multi-workspace-picker'

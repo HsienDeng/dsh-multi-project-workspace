@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Multi-folder Project Workspace",
+    "description": "Create a workspace by naming a project and adding multiple source folders through the system folder picker."
+  }
+}
