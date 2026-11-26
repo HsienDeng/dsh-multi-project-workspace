@@ -1,0 +1,54 @@
+{
+  "format": 1,
+  "title": {
+    "en": "DeepSeek Harness Community Plugins",
+    "zh": "DeepSeek Harness 社区插件"
+  },
+  "description": {
+    "en": "Community-authored DSH plugins.",
+    "zh": "社区编写的 DSH 插件。"
+  },
+  "metadata": {},
+  "plugins": [
+    {
+      "name": "@dsh-local/multi-workspace-picker",
+      "title": {
+        "en": "Multi-Folder Project Workspace",
+        "zh": "多文件夹项目工作区"
+      },
+      "description": {
+        "en": "Create one workspace from multiple source folders via the native folder picker (Windows).",
+        "zh": "通过系统文件夹选择器把多个源文件夹聚合为一个工作区（Windows）。"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzNiAzNiIgd2lkdGg9IjM2IiBoZWlnaHQ9IjM2Ij4KICA8cGF0aCBmaWxsPSIjMTY3N2ZmIiBkPSJNNCA5YTIgMiAwIDAgMSAyLTJoOGwzIDNoMTNhMiAyIDAgMCAxIDIgMnYxNWEyIDIgMCAwIDEtMiAySDZhMiAyIDAgMCAxLTItMnoiLz4KICA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNNCAxM2gyOHYxNGEyIDIgMCAwIDEtMiAySDZhMiAyIDAgMCAxLTItMnoiLz4KICA8cGF0aCBmaWxsPSJub25lIiBzdHJva2U9IiMxNjc3ZmYiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMSAyMWw0IDQgOS05Ii8+Cjwvc3ZnPgo=",
+      "author": "HsienDeng",
+      "homepage": "https://github.com/HsienDeng/dsh-multi-project-workspace",
+      "repository": {
+        "url": "https://github.com/HsienDeng/dsh-multi-project-workspace"
+      },
+      "metadata": {
+        "keywords": [
+          "dsh",
+          "workspace",
+          "multi-folder",
+          "project",
+          "windows-junction"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1795675216,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/HsienDeng/dsh-multi-project-workspace",
+            "commit": "53983d743c0b0a1dd4d08da00ffbb6aea0e238a8"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-0"
+          }
+        }
+      ]
+    }
+  ]
+}
